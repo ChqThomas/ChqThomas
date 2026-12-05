@@ -7,7 +7,7 @@
 
 #### ⭐ Recent Stars
 
-- [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) - Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in (5 days ago)
+- [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) - Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking. (5 days ago)
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity &#43; infrastructure attack matrices. (2 weeks ago)
 - [acosta290/fluvy](https://github.com/acosta290/fluvy) - A premium theme and card library for Home Assistant: a card for every part of the house, a light and dark theme in palettes to choose from, automatic dashboards built from your home, a wall panel and kiosk mode for tablets, and a settings panel, one design for all of Home Assistant, installed through HACS (2 weeks ago)
 - [khromov/gpuix-svelte](https://github.com/khromov/gpuix-svelte) - Build native desktop apps for Mac, Windows and Linux with Svelte and GPUI (1 month ago)
